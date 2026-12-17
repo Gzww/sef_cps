@@ -1,0 +1,19 @@
+EVALUATION AND REPRODUCIBILITY LICENSE (ALL RIGHTS RESERVED)
+
+Copyright (c) 2026 The Contributors. All Rights Reserved.
+
+1. LIMITED EVALUATION GRANT
+   This software and benchmark verification repository is provided solely for
+   scientific peer-review evaluation and reproducibility verification of the
+   SEF-CPS control and scheduling framework.
+
+2. RESTRICTIONS PRIOR TO FORMAL PUBLICATION
+   No part of this repository may be copied, redistributed, incorporated into
+   other software or publications, or used for commercial or derivative
+   research purposes without prior written permission from the copyright
+   holders.
+
+3. OPEN BENCHMARK DATA SOURCES
+   Underlying public network and time-series benchmarks originate from
+   open-source repositories: csiro-energy-systems/Synthetic-NEM-2000bus-Data
+   and UNSW-CEEM/NEMOSIS.
